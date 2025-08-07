@@ -3,6 +3,6 @@
     "main": "index.js",
     "dependencies": {
         "@pulumi/pulumi": "^3.66.0",
-        "@pulumi/kubernetes": "^3.26.0"
+        "@pulumi/kubernetes": "^4.23.0"
     }
 }
